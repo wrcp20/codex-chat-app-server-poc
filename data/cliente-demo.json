@@ -1,0 +1,19 @@
+{
+  "cliente": {
+    "id": "demo-001",
+    "nombre": "BIESS prueba",
+    "pais": "Ecuador",
+    "estado": "piloto"
+  },
+  "objetivo": "Validar si un chat local puede usar la sesion OAuth de Codex CLI y leer contexto JSON sin usar OpenAI API key.",
+  "restricciones": [
+    "No llamar directamente a la API de OpenAI",
+    "No leer tokens internos de Codex",
+    "Ejecutar solo como prueba local"
+  ],
+  "preguntas_sugeridas": [
+    "Resume el objetivo del piloto.",
+    "Lista las restricciones y explica por que importan.",
+    "Propón los proximos pasos para convertir esto en una demo."
+  ]
+}

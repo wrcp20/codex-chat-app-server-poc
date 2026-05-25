@@ -1,0 +1,16 @@
+{
+  "codex_mode": "app_server",
+  "codex_command": ["codex", "exec", "--skip-git-repo-check"],
+  "app_server_command": ["codex", "app-server", "--listen", "stdio://"],
+  "app_server_config_overrides": ["mcp_servers={}"],
+  "app_server_autostart": true,
+  "app_server_turn_timeout_seconds": 180,
+  "fallback_to_exec": false,
+  "model": "gpt-5.4-mini",
+  "reasoning_effort": "low",
+  "service_tier": null,
+  "codex_timeout_seconds": 180,
+  "max_request_bytes": 1000000,
+  "max_context_file_bytes": 64000,
+  "system_prompt": "Eres un asistente local ejecutado mediante Codex CLI. Responde en espanol, usa el contexto JSON si se incluye y no inventes datos que no aparezcan en el contexto."
+}
